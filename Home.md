@@ -1,1 +1,1 @@
-Welcome to the GMML wiki!
+Welcome to the GWML wiki!
